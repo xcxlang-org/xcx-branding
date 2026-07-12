@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="/mascot/lion-hug/lion-hug-transparent.webp width="260" alt="XCX mascot" />
+  <img src="/mascot/lion-hug/lion-hug-transparent.svg" width="260" alt="XCX mascot" />
 </p>
 
 # XCX Branding
