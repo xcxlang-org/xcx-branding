@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="/mascot/lion-hug/lion-hug-transparent.svg" width="260" alt="XCX mascot" />
+  <img src="mascot/lion-hug/lion-hug-white.png" width="260" alt="XCX mascot" />
 </p>
 
 # XCX Branding
@@ -12,7 +12,7 @@ logo, mascot, wordmark, and usage guidelines.
 | Folder | Contents |
 | --- | --- |
 | [`logo/`](logo/) | XCX and PAX logos — SVG, PNG, WebP, and favicon set |
-| [`mascot/`](mascot/) | Official XCX mascot artwork (lion) |
+| [`mascot/`](mascot/) | Official XCX mascot artwork (lion hugging a rabbit) |
 | [`wordmark/`](wordmark/) | "XCX" text wordmark, light/dark variants |
 | [`banner/`](banner/) | Banner used in the org profile README |
 
